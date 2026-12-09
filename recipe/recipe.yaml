@@ -54,6 +54,10 @@ tests:
       imports:
         - conda_forge_feedstock_ops
         - conda_forge_feedstock_ops.check_solvable
+        - conda_forge_feedstock_ops.convert
+        - conda_forge_feedstock_ops.lint
+        - conda_forge_feedstock_ops.rerender
+        - conda_forge_feedstock_ops.update_version
       pip_check: false
       python_version:
         - ${{ python_min }}.*
