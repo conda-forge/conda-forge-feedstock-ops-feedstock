@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/regro/conda-forge-feedstock-ops/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 1beb2d07c1c8cbffea1ea4c30a07199d1271f090ccb8d4b087f1c14a14ed9c50
+  sha256: a11fe2a5a5758789d85feb08b7aed2fc14dcd406e16a193819138a2ceca1f40c
 
 build:
   number: 0
