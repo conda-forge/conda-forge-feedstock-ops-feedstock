@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: conda-forge-feedstock-ops
-  version: "0.22.0"
+  version: "0.22.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/regro/conda-forge-feedstock-ops/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 0d889eca047b9723be2ddd90f8d668bf726fc03f147c4fc53c711e4440699977
+  sha256: a82fff367c7b0b47c5f819e6927e87a0f8da7b3662be6bc313b73cd52ec6ae04
 
 build:
   number: 0
@@ -41,7 +41,7 @@ requirements:
     - py-rattler >=0.28.0,<0.29a0
     - pydantic >=2.13
     - pydantic-settings >=2.15.0,<3.0.0
-    - rattler-build-conda-compat >=1.4.15,<2.0.0a0
+    - rattler-build-conda-compat >=1.4.25,<2.0.0a0
     - requests
     - ruamel.yaml
     - ruamel.yaml.jinja2
